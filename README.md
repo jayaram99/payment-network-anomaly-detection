@@ -132,18 +132,6 @@ Example insights this project can surface:
 - High-risk participants often combine multiple signals, such as high anomaly counts, elevated failure rates, and frequent transactions.
 - Long settlement delays and unusual country/channel/device combinations can indicate operational or fraud-review risk.
 - Transaction bursts are easier to detect when participant-level frequency features are included alongside transaction-level features.
-
-## Resume Relevance
-
-This project demonstrates practical analytics skills for payment risk, fraud analytics, and financial data monitoring roles:
-
-- Synthetic data generation for privacy-safe analytics
-- Feature engineering for transaction behavior
-- Unsupervised anomaly detection using scikit-learn
-- Participant-level risk scoring
-- SQL-based business analysis
-- Data visualization and clear project documentation
-
-## Important Note
+Important Note
 
 This project is for portfolio and learning purposes only. It does not use real customer data and should not be treated as a production fraud detection system.
