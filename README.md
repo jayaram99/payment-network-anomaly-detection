@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project detects unusual payment transaction behavior and participant-level risk patterns using a fully synthetic payment network dataset. It is designed as a polished, recruiter-friendly analytics project that can be cloned, run locally, and reviewed quickly.
+This project detects unusual payment transaction behavior and participant-level risk patterns using a fully synthetic payment network dataset. It is designed as a project that can be cloned, run locally, and reviewed quickly.
 
 The pipeline generates synthetic transactions, injects realistic anomaly patterns, applies multiple anomaly detection methods, scores participant risk, and exports charts for business review.
 
